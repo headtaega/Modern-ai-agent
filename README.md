@@ -7,8 +7,6 @@ Features
 - Read and inspect files
 - Create and modify files
 - Execute Python scripts
-- LLM-powered function calling
-- Iterative task execution
 
 Tech Stack
 
